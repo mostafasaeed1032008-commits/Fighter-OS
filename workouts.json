@@ -1,0 +1,41 @@
+{
+  "presets": [
+    {
+      "id": "wt001",
+      "name": "Boxer Fundamentals",
+      "description": "Upper body strength and conditioning for boxing. Push, pull and core.",
+      "sports": ["Boxing"],
+      "slots": [
+        { "exId": "ex001", "sets": 4, "reps": 15, "rest": 60 },
+        { "exId": "ex002", "sets": 3, "reps": 8,  "rest": 90 },
+        { "exId": "ex004", "sets": 3, "reps": 1,  "rest": 60 },
+        { "exId": "ex006", "sets": 3, "reps": 10, "rest": 60 },
+        { "exId": "ex011", "sets": 3, "reps": 1,  "rest": 30 }
+      ]
+    },
+    {
+      "id": "wt002",
+      "name": "Leg Day — Kicker",
+      "description": "Lower body power and strength optimised for kicking sports.",
+      "sports": ["Kickboxing", "Sanda", "Kung Fu"],
+      "slots": [
+        { "exId": "ex003", "sets": 4, "reps": 5,  "rest": 180 },
+        { "exId": "ex008", "sets": 4, "reps": 6,  "rest": 120 },
+        { "exId": "ex012", "sets": 3, "reps": 10, "rest": 90 },
+        { "exId": "ex015", "sets": 3, "reps": 8,  "rest": 90 }
+      ]
+    },
+    {
+      "id": "wt003",
+      "name": "Wrestler Power",
+      "description": "Full body strength and grip for wrestling and clinch work.",
+      "sports": ["Wrestling"],
+      "slots": [
+        { "exId": "ex005", "sets": 4, "reps": 4,  "rest": 180 },
+        { "exId": "ex002", "sets": 4, "reps": 6,  "rest": 120 },
+        { "exId": "ex010", "sets": 3, "reps": 1,  "rest": 90 },
+        { "exId": "ex004", "sets": 3, "reps": 1,  "rest": 60 }
+      ]
+    }
+  ]
+}

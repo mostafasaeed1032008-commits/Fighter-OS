@@ -1,0 +1,437 @@
+[
+  {
+    "id": "ex001",
+    "name": "Push-Up",
+    "bank": "Strength",
+    "category": "Push",
+    "description": "Classic upper body push movement. Develops chest, triceps and anterior deltoids. Foundational for all striking sports. Progress from knee push-ups to archer push-ups as strength improves.",
+    "difficulty": 2,
+    "basePoints": 3,
+    "muscles": {
+      "chest": 8,
+      "back": 1,
+      "shoulders": 5,
+      "triceps": 7,
+      "biceps": 1,
+      "core": 4,
+      "glutes": 0,
+      "quads": 0,
+      "hamstrings": 0,
+      "calves": 0,
+      "grip": 0
+    },
+    "sports": ["Boxing", "Kickboxing", "Kung Fu", "Sanda"],
+    "tags": ["bodyweight", "beginner", "push", "foundational"],
+    "media": {
+      "thumbnail": "",
+      "images": [],
+      "videos": []
+    }
+  },
+  {
+    "id": "ex002",
+    "name": "Pull-Up",
+    "bank": "Strength",
+    "category": "Pull",
+    "description": "Vertical pulling movement. Builds a powerful back and biceps. Essential for clinch strength in wrestling and grappling. Use controlled tempo — 2 seconds up, 3 seconds down.",
+    "difficulty": 3,
+    "basePoints": 5,
+    "muscles": {
+      "chest": 1,
+      "back": 9,
+      "shoulders": 4,
+      "triceps": 0,
+      "biceps": 8,
+      "core": 3,
+      "glutes": 0,
+      "quads": 0,
+      "hamstrings": 0,
+      "calves": 0,
+      "grip": 7
+    },
+    "sports": ["Wrestling", "Kung Fu"],
+    "tags": ["bodyweight", "strength", "vertical pull", "grip"],
+    "media": {
+      "thumbnail": "",
+      "images": [],
+      "videos": []
+    }
+  },
+  {
+    "id": "ex003",
+    "name": "Back Squat",
+    "bank": "Strength",
+    "category": "Legs",
+    "description": "King of lower body movements. Builds massive leg power essential for all striking and grappling. Develops hip drive for powerful kicks. Keep chest up and knees tracking over toes.",
+    "difficulty": 3,
+    "basePoints": 6,
+    "muscles": {
+      "chest": 0,
+      "back": 4,
+      "shoulders": 2,
+      "triceps": 0,
+      "biceps": 0,
+      "core": 6,
+      "glutes": 8,
+      "quads": 9,
+      "hamstrings": 6,
+      "calves": 3,
+      "grip": 0
+    },
+    "sports": ["Kickboxing", "Sanda", "Boxing", "Wrestling"],
+    "tags": ["compound", "legs", "foundational", "barbell"],
+    "media": {
+      "thumbnail": "",
+      "images": [],
+      "videos": []
+    }
+  },
+  {
+    "id": "ex004",
+    "name": "Plank",
+    "bank": "Strength",
+    "category": "Core",
+    "description": "Isometric core stability exercise. Builds the iron core needed to transfer power through all striking and grappling movements. Posterior pelvic tilt — no sagging hips.",
+    "difficulty": 1,
+    "basePoints": 2,
+    "muscles": {
+      "chest": 2,
+      "back": 3,
+      "shoulders": 4,
+      "triceps": 2,
+      "biceps": 0,
+      "core": 9,
+      "glutes": 4,
+      "quads": 2,
+      "hamstrings": 0,
+      "calves": 0,
+      "grip": 0
+    },
+    "sports": ["Boxing", "Kickboxing", "Sanda", "Kung Fu", "Wrestling"],
+    "tags": ["isometric", "core", "stability", "beginner"],
+    "media": {
+      "thumbnail": "",
+      "images": [],
+      "videos": []
+    }
+  },
+  {
+    "id": "ex005",
+    "name": "Deadlift",
+    "bank": "Strength",
+    "category": "Pull",
+    "description": "The ultimate full body strength movement. Builds pulling strength, posterior chain, and grip. Directly transfers to takedowns and clinch work. Hip hinge pattern is non-negotiable.",
+    "difficulty": 4,
+    "basePoints": 8,
+    "muscles": {
+      "chest": 0,
+      "back": 9,
+      "shoulders": 2,
+      "triceps": 0,
+      "biceps": 2,
+      "core": 7,
+      "glutes": 9,
+      "quads": 6,
+      "hamstrings": 9,
+      "calves": 2,
+      "grip": 9
+    },
+    "sports": ["Wrestling", "Sanda"],
+    "tags": ["compound", "posterior chain", "heavy", "barbell"],
+    "media": {
+      "thumbnail": "",
+      "images": [],
+      "videos": []
+    }
+  },
+  {
+    "id": "ex006",
+    "name": "Medicine Ball Slam",
+    "bank": "Power",
+    "category": "Full Body",
+    "description": "Explosive total body power exercise. Develops rotational power and the ability to generate force from the ground up — essential for hard punching. Full extension on every rep.",
+    "difficulty": 2,
+    "basePoints": 5,
+    "muscles": {
+      "chest": 3,
+      "back": 5,
+      "shoulders": 6,
+      "triceps": 4,
+      "biceps": 2,
+      "core": 8,
+      "glutes": 4,
+      "quads": 3,
+      "hamstrings": 2,
+      "calves": 1,
+      "grip": 5
+    },
+    "sports": ["Boxing", "Kickboxing", "Sanda"],
+    "tags": ["explosive", "power", "med ball", "conditioning"],
+    "media": {
+      "thumbnail": "",
+      "images": [],
+      "videos": []
+    }
+  },
+  {
+    "id": "ex007",
+    "name": "Rotational Med Ball Throw",
+    "bank": "Power",
+    "category": "Rotational",
+    "description": "Develops rotational power that directly translates to hook and cross power. Stand sideways to a wall, rotate through the hips and drive the ball into the wall.",
+    "difficulty": 2,
+    "basePoints": 5,
+    "muscles": {
+      "chest": 4,
+      "back": 4,
+      "shoulders": 5,
+      "triceps": 3,
+      "biceps": 3,
+      "core": 9,
+      "glutes": 5,
+      "quads": 3,
+      "hamstrings": 2,
+      "calves": 1,
+      "grip": 5
+    },
+    "sports": ["Boxing", "Kickboxing", "Sanda", "Kung Fu"],
+    "tags": ["rotational", "power", "sport-specific", "med ball"],
+    "media": {
+      "thumbnail": "",
+      "images": [],
+      "videos": []
+    }
+  },
+  {
+    "id": "ex008",
+    "name": "Box Jump",
+    "bank": "Power",
+    "category": "Lower Body",
+    "description": "Plyometric lower body power exercise. Develops fast-twitch muscle fibers in the legs for explosive movement, footwork and kicks. Land softly — absorb force through the full foot.",
+    "difficulty": 3,
+    "basePoints": 6,
+    "muscles": {
+      "chest": 0,
+      "back": 1,
+      "shoulders": 0,
+      "triceps": 0,
+      "biceps": 0,
+      "core": 4,
+      "glutes": 8,
+      "quads": 9,
+      "hamstrings": 6,
+      "calves": 7,
+      "grip": 0
+    },
+    "sports": ["Kickboxing", "Sanda", "Kung Fu", "Wrestling"],
+    "tags": ["plyometric", "explosive", "legs", "fast-twitch"],
+    "media": {
+      "thumbnail": "",
+      "images": [],
+      "videos": []
+    }
+  },
+  {
+    "id": "ex009",
+    "name": "Burpee",
+    "bank": "Conditioning",
+    "category": "Full Body",
+    "description": "Total body conditioning exercise. Builds cardiovascular endurance while maintaining strength. Simulates the demands of a fight with explosive transitions from floor to standing.",
+    "difficulty": 3,
+    "basePoints": 5,
+    "muscles": {
+      "chest": 5,
+      "back": 3,
+      "shoulders": 4,
+      "triceps": 4,
+      "biceps": 1,
+      "core": 6,
+      "glutes": 5,
+      "quads": 6,
+      "hamstrings": 4,
+      "calves": 4,
+      "grip": 0
+    },
+    "sports": ["Boxing", "Kickboxing", "Sanda", "Kung Fu"],
+    "tags": ["conditioning", "full body", "cardio", "fight prep"],
+    "media": {
+      "thumbnail": "",
+      "images": [],
+      "videos": []
+    }
+  },
+  {
+    "id": "ex010",
+    "name": "Farmer's Carry",
+    "bank": "Strength",
+    "category": "Grip",
+    "description": "Loaded carry for grip, forearms, and full body stability. Builds crushing grip needed for clinch work, takedowns, and weapon control. Walk with purpose — no swaying.",
+    "difficulty": 2,
+    "basePoints": 4,
+    "muscles": {
+      "chest": 1,
+      "back": 5,
+      "shoulders": 4,
+      "triceps": 1,
+      "biceps": 3,
+      "core": 7,
+      "glutes": 3,
+      "quads": 2,
+      "hamstrings": 2,
+      "calves": 3,
+      "grip": 10
+    },
+    "sports": ["Wrestling", "Sanda", "Kung Fu"],
+    "tags": ["grip", "carry", "functional", "loaded carry"],
+    "media": {
+      "thumbnail": "",
+      "images": [],
+      "videos": []
+    }
+  },
+  {
+    "id": "ex011",
+    "name": "Shadow Boxing",
+    "bank": "Skill",
+    "category": "Striking",
+    "description": "Fundamental skill development drill. Practice combinations, footwork and timing without resistance. The foundation of all striking arts. Visualize an opponent — move with intention.",
+    "difficulty": 1,
+    "basePoints": 3,
+    "muscles": {
+      "chest": 4,
+      "back": 3,
+      "shoulders": 6,
+      "triceps": 4,
+      "biceps": 3,
+      "core": 6,
+      "glutes": 3,
+      "quads": 4,
+      "hamstrings": 2,
+      "calves": 4,
+      "grip": 2
+    },
+    "sports": ["Boxing", "Kickboxing", "Sanda", "Kung Fu"],
+    "tags": ["skill", "technical", "striking", "beginner"],
+    "media": {
+      "thumbnail": "",
+      "images": [],
+      "videos": []
+    }
+  },
+  {
+    "id": "ex012",
+    "name": "Romanian Deadlift",
+    "bank": "Strength",
+    "category": "Legs",
+    "description": "Hip hinge pattern isolating the hamstrings and glutes. Teaches proper posterior chain loading for all pulling movements and kick generation from the hip. Maintain a neutral spine throughout.",
+    "difficulty": 2,
+    "basePoints": 4,
+    "muscles": {
+      "chest": 0,
+      "back": 6,
+      "shoulders": 1,
+      "triceps": 0,
+      "biceps": 0,
+      "core": 5,
+      "glutes": 8,
+      "quads": 2,
+      "hamstrings": 9,
+      "calves": 1,
+      "grip": 4
+    },
+    "sports": ["Wrestling", "Kickboxing", "Sanda"],
+    "tags": ["pattern", "foundational", "hinge", "posterior chain"],
+    "media": {
+      "thumbnail": "",
+      "images": [],
+      "videos": []
+    }
+  },
+  {
+    "id": "ex013",
+    "name": "Overhead Press",
+    "bank": "Strength",
+    "category": "Push",
+    "description": "Vertical pressing strength. Builds overhead power and shoulder stability essential for uppercuts, overhand punches, and takedown defense. Brace the core tight — no lumbar hyperextension.",
+    "difficulty": 3,
+    "basePoints": 5,
+    "muscles": {
+      "chest": 3,
+      "back": 2,
+      "shoulders": 9,
+      "triceps": 6,
+      "biceps": 0,
+      "core": 5,
+      "glutes": 2,
+      "quads": 2,
+      "hamstrings": 0,
+      "calves": 0,
+      "grip": 3
+    },
+    "sports": ["Boxing", "Kickboxing", "Kung Fu"],
+    "tags": ["barbell", "overhead", "shoulders", "push"],
+    "media": {
+      "thumbnail": "",
+      "images": [],
+      "videos": []
+    }
+  },
+  {
+    "id": "ex014",
+    "name": "Ab Wheel Rollout",
+    "bank": "Strength",
+    "category": "Core",
+    "description": "Advanced core anti-extension exercise. Builds incredible anterior core strength that protects the spine during heavy lifting and transfers directly to punching power.",
+    "difficulty": 4,
+    "basePoints": 6,
+    "muscles": {
+      "chest": 2,
+      "back": 3,
+      "shoulders": 5,
+      "triceps": 3,
+      "biceps": 0,
+      "core": 10,
+      "glutes": 3,
+      "quads": 0,
+      "hamstrings": 0,
+      "calves": 0,
+      "grip": 2
+    },
+    "sports": ["Boxing", "Kickboxing", "Sanda", "Kung Fu"],
+    "tags": ["core", "advanced", "anti-extension", "ab wheel"],
+    "media": {
+      "thumbnail": "",
+      "images": [],
+      "videos": []
+    }
+  },
+  {
+    "id": "ex015",
+    "name": "Single Leg Romanian Deadlift",
+    "bank": "Strength",
+    "category": "Legs",
+    "description": "Unilateral balance and posterior chain strength. Develops the single-leg stability required for powerful kicks and directional movement. Challenges proprioception under load.",
+    "difficulty": 4,
+    "basePoints": 6,
+    "muscles": {
+      "chest": 0,
+      "back": 5,
+      "shoulders": 0,
+      "triceps": 0,
+      "biceps": 0,
+      "core": 7,
+      "glutes": 9,
+      "quads": 3,
+      "hamstrings": 9,
+      "calves": 4,
+      "grip": 3
+    },
+    "sports": ["Kickboxing", "Sanda", "Kung Fu"],
+    "tags": ["unilateral", "balance", "posterior chain", "legs"],
+    "media": {
+      "thumbnail": "",
+      "images": [],
+      "videos": []
+    }
+  }
+]

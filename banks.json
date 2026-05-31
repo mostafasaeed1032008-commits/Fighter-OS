@@ -1,0 +1,57 @@
+{
+  "banks": [
+    {
+      "id": "strength",
+      "name": "Strength",
+      "icon": "◈",
+      "description": "Maximal force production. Barbell, dumbbell and bodyweight movements.",
+      "categories": ["Push", "Pull", "Legs", "Core", "Grip"]
+    },
+    {
+      "id": "power",
+      "name": "Power",
+      "icon": "⚡",
+      "description": "Explosive force production. Plyometrics, med ball and Olympic lifts.",
+      "categories": ["Upper Body", "Lower Body", "Rotational", "Full Body"]
+    },
+    {
+      "id": "conditioning",
+      "name": "Conditioning",
+      "icon": "◉",
+      "description": "Cardiovascular and work capacity training.",
+      "categories": ["Full Body", "Circuits", "Cardio", "HIIT"]
+    },
+    {
+      "id": "skill",
+      "name": "Skill",
+      "icon": "◍",
+      "description": "Sport-specific technical drills and movement patterns.",
+      "categories": ["Striking", "Grappling", "Footwork", "Defense", "Combinations"]
+    },
+    {
+      "id": "mobility",
+      "name": "Mobility",
+      "icon": "◯",
+      "description": "Flexibility, joint health and movement quality.",
+      "categories": ["Upper Body", "Lower Body", "Full Body", "Hip Flexors", "Thoracic"]
+    },
+    {
+      "id": "recovery",
+      "name": "Recovery",
+      "icon": "◌",
+      "description": "Active recovery, breathwork and regeneration.",
+      "categories": ["Breathing", "Stretching", "Cold Exposure", "Foam Roll"]
+    }
+  ],
+  "sports": [
+    { "id": "boxing", "name": "Boxing", "color": "#e8443a" },
+    { "id": "kickboxing", "name": "Kickboxing", "color": "#f0b429" },
+    { "id": "sanda", "name": "Sanda", "color": "#2ec4b6" },
+    { "id": "kungfu", "name": "Kung Fu", "color": "#4a9eff" },
+    { "id": "wrestling", "name": "Wrestling", "color": "#a78bfa" }
+  ],
+  "muscles": [
+    "chest", "back", "shoulders", "triceps", "biceps",
+    "core", "glutes", "quads", "hamstrings", "calves", "grip"
+  ]
+}
